@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:barrier",
+    "minecraft:light",
+    "minecraft:structure_void"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "item.voxpaint.brush": "Pincel do Artesão",
+  "key.category.voxpaint.main": "VoxPaint",
+  "key.voxpaint.wheel": "Abrir Roda do Pincel",
+  "screen.voxpaint.brush": "Roda de Cores do VoxPaint",
+  "screen.voxpaint.mode.tint": "Modo: Tingir",
+  "screen.voxpaint.mode.coat": "Modo: Tinta Sólida",
+  "screen.voxpaint.size": "Área: %sx%s",
+  "color.voxpaint.clear": "Limpar Tinta",
+  "message.voxpaint.eyedropper.paint": "Cor copiada: %s",
+  "message.voxpaint.eyedropper.sample": "Cor amostrada do bloco: %s",
+  "message.voxpaint.eyedropper.clear": "Pincel definido para Limpar Tinta",
+  "message.voxpaint.cannot_paint": "Este bloco não pode ser pintado",
+  "message.voxpaint.no_dye": "Precisa de um corante compatível no inventário",
+  "tooltip.voxpaint.brush.color": "Cor: %s",
+  "tooltip.voxpaint.brush.mode_tint": "Estilo: Tingir (mantém textura original)",
+  "tooltip.voxpaint.brush.mode_coat": "Estilo: Tinta Sólida (fosco)",
+  "tooltip.voxpaint.brush.size": "Área: %sx%s",
+  "tooltip.voxpaint.wheel_hint": "Pressione [%s] ou clique direito no ar para abrir a roda",
+  "tooltip.voxpaint.shift_scroll_hint": "Shift + Scroll para trocar o tamanho da área",
+  "tooltip.voxpaint.block.painted": "Pintado: %s",
+  "hud.voxpaint.brush": "%s (%sx%s) [%s]"
+}

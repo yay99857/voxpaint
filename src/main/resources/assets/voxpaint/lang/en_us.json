@@ -1,0 +1,23 @@
+{
+  "item.voxpaint.brush": "Artisan's Brush",
+  "key.category.voxpaint.main": "VoxPaint",
+  "key.voxpaint.wheel": "Open Brush Wheel",
+  "screen.voxpaint.brush": "VoxPaint Brush Wheel",
+  "screen.voxpaint.mode.tint": "Mode: Tint",
+  "screen.voxpaint.mode.coat": "Mode: Solid Coat",
+  "screen.voxpaint.size": "Area: %sx%s",
+  "color.voxpaint.clear": "Clear Paint",
+  "message.voxpaint.eyedropper.paint": "Picked paint: %s",
+  "message.voxpaint.eyedropper.sample": "Sampled block color: %s",
+  "message.voxpaint.eyedropper.clear": "Brush set to Clear Paint",
+  "message.voxpaint.cannot_paint": "This block cannot be painted",
+  "message.voxpaint.no_dye": "Need a matching dye in your inventory",
+  "tooltip.voxpaint.brush.color": "Color: %s",
+  "tooltip.voxpaint.brush.mode_tint": "Style: Tint (keeps block texture)",
+  "tooltip.voxpaint.brush.mode_coat": "Style: Solid Coat (matte finish)",
+  "tooltip.voxpaint.brush.size": "Area: %sx%s",
+  "tooltip.voxpaint.wheel_hint": "Press [%s] or Right-Click air for wheel",
+  "tooltip.voxpaint.shift_scroll_hint": "Shift + Scroll to change area size",
+  "tooltip.voxpaint.block.painted": "Painted: %s",
+  "hud.voxpaint.brush": "%s (%sx%s) [%s]"
+}
