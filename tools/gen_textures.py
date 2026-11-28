@@ -130,7 +130,7 @@ def generate_gui_sprites():
 
 if __name__ == "__main__":
     # Item icons (brush_handle.png, brush_bristles.png) are authored in Pontilha:
-    # see art-src/artisan_brush.pontilha.
+    # see art-src/voxs_brush.pontilha.
     generate_paint_coat()
     generate_logo()
     generate_gui_sprites()

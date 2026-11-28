@@ -14,7 +14,7 @@
 
 ![Animated radial color wheel](https://media.forgecdn.net/attachments/2287/73/brush-wheel-gif.gif)
 
-- **Artisan's Brush (`voxpaint:brush`):**
+- **Voxs Brush (`voxpaint:brush`):**
   - Two-ring radial color wheel (**30 colors** + Clear) with smooth animations, clickable swatches, and scroll-wheel color cycling.
   - **Tint Mode** keeps original block details; **Solid Coat Mode** gives a clean matte coat.
   - Paints **any block** — grass, short/tall grass, flowers, leaves, stairs, slabs, chests, and modded machines without breaking `BlockEntity` behavior.
@@ -32,7 +32,7 @@
 - **Right-Click block:** Paint — also works on functional blocks (furnaces, machines, reactor controllers) without opening their menu
 - **Shift + Right-Click block:** Eyedropper (copies paint color/mode)
 - **Late-Mid Game Recipe** (Rare & Fire-Resistant):
-  - **Artisan's Brush:** Amethyst Shard + Wool + Diamond + Gold Ingot + Blaze Rod
+  - **Voxs Brush:** Amethyst Shard + Wool + Diamond + Gold Ingot + Blaze Rod
 
 ---
 
@@ -42,7 +42,7 @@
 
 *Inspirado em Voxium por `@BorgesDev`.*
 
-- **Pincel do Artesão:** 30 cores em 2 anéis, modo **Tingir** ou **Tinta Sólida**, cerdas animadas que mudam de cor e conta-gotas (`Shift + Clique Direito`). Pinta também blocos com menu (fornalhas, máquinas, controladores de reator) sem abrir a interface.
+- **Pincel Voxs:** 30 cores em 2 anéis, modo **Tingir** ou **Tinta Sólida**, cerdas animadas que mudam de cor e conta-gotas (`Shift + Clique Direito`). Pinta também blocos com menu (fornalhas, máquinas, controladores de reator) sem abrir a interface.
 - **Controles:** `R` ou clique direito no ar abre a roda; `Scroll` na roda troca de cor; `Shift + Scroll` muda a área (`1x1`, `3x3`, `5x5`).
 - **Compatível com mods:** armazena os dados por chunk sem substituir blocos nem quebrar máquinas, com tags, JSON para datapacks e API Java para addons.
 

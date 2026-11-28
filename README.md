@@ -2,7 +2,7 @@
 
 # VoxPaint
 
-**Late-mid game Artisan's Brush for Minecraft 26.3 (NeoForge): paint any vanilla or modded block (including grass, flowers, plants, leaves, and machines) with a handcrafted two-ring radial color wheel.**
+**Late-mid game Voxs Brush for Minecraft 26.3 (NeoForge): paint any vanilla or modded block (including grass, flowers, plants, leaves, and machines) with a handcrafted two-ring radial color wheel.**
 
 *Inspired by [Voxium](https://x.com/BorgesDev) by `@BorgesDev`.*
 
@@ -18,7 +18,7 @@
 
 ## 🎨 Features
 - **Universal Block Compatibility:** Works automatically on **any vanilla or modded block** (grass, short/tall grass, flowers, leaves, stairs, slabs, fences, chests, and modded machines with `BlockEntity`) without replacing the underlying `BlockState`.
-- **Artisan's Brush (`voxpaint:brush`):**
+- **Voxs Brush (`voxpaint:brush`):**
   - **30-color concentric radial wheel** (10 inner neutrals/naturals + 20 outer spectrum hues + center Clear option).
   - **Tint Mode** preserves the block's original texture details; **Solid Coat Mode** applies a clean matte painted finish.
   - **Animated bristles** dynamically tinted to your selected color.
@@ -36,7 +36,7 @@
 ![Color wheel screenshot](docs/screenshots/brush-wheel.png)
 
 ## 🛠 Crafting (Late-Mid Game, Rare & Fire-Resistant)
-- **Artisan's Brush:** `Amethyst Shard`, `#minecraft:wool`, `Diamond`, `Gold Ingot`, `Blaze Rod` (`" AW"`, `" DG"`, `"B  "`)
+- **Voxs Brush:** `Amethyst Shard`, `#minecraft:wool`, `Diamond`, `Gold Ingot`, `Blaze Rod` (`" AW"`, `" DG"`, `"B  "`)
 
 ## 🧩 Modpack, Datapack & Addon Support
 - **Block Tags:** `#voxpaint:unpaintable`, `#voxpaint:use_block_first`
@@ -48,12 +48,12 @@
 
 ## 🇧🇷 Em Português
 
-**Pincel do Artesão para Minecraft 26.3 (NeoForge): pinte qualquer bloco ou planta (grama, flores, folhas, blocos de outros mods) com uma roda radial de cores.**
+**Pincel Voxs para Minecraft 26.3 (NeoForge): pinte qualquer bloco ou planta (grama, flores, folhas, blocos de outros mods) com uma roda radial de cores.**
 
 *Inspirado em Voxium por `@BorgesDev`.*
 
 - **Compatibilidade universal automática:** não substitui blocos nem quebra inventários/máquinas de outros mods — armazena a cor por chunk e aplica na renderização.
-- **Pincel do Artesão (`voxpaint:brush`):** 30 cores em 2 anéis, modo **Tingir** (mantém a textura original) ou **Tinta Sólida**, cerdas animadas que mudam de cor e conta-gotas (`Shift + Clique Direito`). Pinta também blocos com menu (fornalhas, máquinas, controladores de reator) sem abrir a interface.
+- **Pincel Voxs (`voxpaint:brush`):** 30 cores em 2 anéis, modo **Tingir** (mantém a textura original) ou **Tinta Sólida**, cerdas animadas que mudam de cor e conta-gotas (`Shift + Clique Direito`). Pinta também blocos com menu (fornalhas, máquinas, controladores de reator) sem abrir a interface.
 - **Controles:** `R` ou clique direito no ar abre a roda; `Scroll` na roda passa de cor com transição animada; `Shift + Scroll` altera o tamanho da área (`1x1`, `3x3`, `5x5`).
 - **Craft Late-Mid Game:** usa `Blaze Rod`, `Diamond`, `Gold Ingot`, `Amethyst Shard` e `#minecraft:wool`.
 
@@ -64,4 +64,4 @@
 ./gradlew runClient            # launch dev client
 ./gradlew runShots             # regenerate README/CurseForge GIFs and screenshots
 ```
-Editable animated item sources created in Pontilha live in `art-src/artisan_brush.pontilha`. MIT License.
+Editable animated item sources created in Pontilha live in `art-src/voxs_brush.pontilha`. MIT License.

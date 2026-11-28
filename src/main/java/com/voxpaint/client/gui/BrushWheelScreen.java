@@ -30,7 +30,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 /**
- * Handcrafted two-ring radial color wheel for the Artisan's Brush.
+ * Handcrafted two-ring radial color wheel for the Voxs Brush.
  * Uses continuous 360-degree radial sector matching and sticky hover so the ring never fights the cursor.
  */
 public class BrushWheelScreen extends Screen {
