@@ -6,8 +6,6 @@
 
 *Inspired by [Voxium](https://x.com/BorgesDev) by `@BorgesDev`.*
 
-*🇧🇷 Versão em português mais abaixo.*
-
 ![Overview of painted grass and flowers](docs/screenshots/overview.png)
 
 ## ✨ Showcase
@@ -45,17 +43,6 @@
 - **Server Config (`voxpaint-server.toml`):** optional Survival dye consumption (`consumeDyes`, `usesPerDye`), optional tool durability (`brushDurability`), `maxRadius`, `preserveOnBreak` (`SILK_TOUCH_ONLY` / `ALWAYS` / `NEVER`), `preserveOnPickBlock`, and `paintDoubleBlocks`.
 
 ---
-
-## 🇧🇷 Em Português
-
-**Pincel Voxs para Minecraft 26.3 (NeoForge): pinte qualquer bloco ou planta (grama, flores, folhas, blocos de outros mods) com uma roda radial de cores.**
-
-*Inspirado em Voxium por `@BorgesDev`.*
-
-- **Compatibilidade universal automática:** não substitui blocos nem quebra inventários/máquinas de outros mods — armazena a cor por chunk e aplica na renderização.
-- **Pincel Voxs (`voxpaint:brush`):** 30 cores em 2 anéis, modo **Tingir** (mantém a textura original) ou **Tinta Sólida**, cerdas animadas que mudam de cor e conta-gotas (`Shift + Clique Direito`). Pinta também blocos com menu (fornalhas, máquinas, controladores de reator) sem abrir a interface.
-- **Controles:** `R` ou clique direito no ar abre a roda; `Scroll` na roda passa de cor com transição animada; `Shift + Scroll` altera o tamanho da área (`1x1`, `3x3`, `5x5`).
-- **Craft Late-Mid Game:** usa `Blaze Rod`, `Diamond`, `Gold Ingot`, `Amethyst Shard` e `#minecraft:wool`.
 
 ## Build & Assets
 ```bash
